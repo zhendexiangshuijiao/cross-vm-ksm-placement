@@ -1,0 +1,29 @@
+# OS / Editor
+.DS_Store
+*.swp
+*.swo
+
+# Local config & generated runtime workspace
+config.env
+workdir/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# VM images, model checkpoints, keys, and run outputs
+*.img
+*.qcow2
+*.ext4
+*.iso
+*.safetensors
+*.ckpt
+*.bin
+*.xor
+*.log
+vm_key
+vm_key.pub
+*.pem
+seed_*/
+results/
