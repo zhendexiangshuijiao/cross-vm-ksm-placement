@@ -2,9 +2,6 @@
 """
 Host-side physical frame verifier using QEMU HMP `gpa2hva` (strict GPA-matched)
 and Host /proc/<pid>/pagemap, /proc/kpagecount, /proc/kpageflags.
-
-Hardware-agnostic: relies exclusively on standard Linux kernel /proc interfaces
-and QEMU's Human Monitor Protocol (HMP) over Unix domain sockets.
 """
 import re
 import socket

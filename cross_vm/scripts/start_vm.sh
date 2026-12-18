@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
-# Portable KVM/QEMU launcher for isolated `model-vm` and `peer-vm` guests.
-# Hardware-agnostic: depends only on x86-64 KVM, QEMU with mem-merge=on, and Linux KSM.
+# KVM/QEMU launcher for isolated `model-vm` and `peer-vm` guests.
 set -euo pipefail
 
 ROLE="${1:-}"

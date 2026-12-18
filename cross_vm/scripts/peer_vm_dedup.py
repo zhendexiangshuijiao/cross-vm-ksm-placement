@@ -7,8 +7,6 @@ V_0..V_{N-1} together with lower-GPA helper frames D_0..D_{N-1} (GPA_D < GPA_V),
 writes XOR-decoded public template pages in two phases (D first, optional delay,
 then V so Linux ksmd deterministically promotes V in-place into the KSM stable
 tree), and measures unprivileged Canary Copy-on-Write (CoW) write latency.
-
-Hardware-agnostic: uses only standard POSIX mmap and Linux /proc/self/pagemap.
 """
 import argparse
 import ctypes

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Hardware-Agnostic Cross-VM KSM Directional Page Placement Benchmark Runner.
+Cross-VM KSM Directional Page Placement Benchmark Runner.
 
 Supports two verification modes on any x86-64 Linux KVM + KSM host:
   1. `--mode scenarios`:
@@ -778,7 +778,7 @@ def summarize_repeated(trials: list, orig_ksm: dict, tuned_ksm: dict, tensor_key
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Hardware-agnostic Cross-VM KSM page placement benchmark.")
+    ap = argparse.ArgumentParser(description="Cross-VM KSM page placement benchmark.")
     ap.add_argument("--config", default="", help="Path to config.env (defaults to <repo_root>/config.env).")
     ap.add_argument("--work-dir", default="", help="Override WORK_DIR.")
     ap.add_argument("--results-dir", default="", help="Override output results directory.")

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Kernel-agnostic Linux KSM directional-merge diagnostic.
+Linux KSM directional-merge diagnostic.
 
 Tests whether Linux `ksmd` deterministically promotes the higher-address page V
 in-place when lower-address helper D and higher-address target V receive identical

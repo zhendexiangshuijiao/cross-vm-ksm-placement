@@ -54,7 +54,7 @@ else
 fi
 
 if [ ! -e /dev/kvm ]; then
-  echo "WARNING: /dev/kvm not found. Enable hardware virtualization (VT-x / AMD-V) before starting VMs." >&2
+  echo "WARNING: /dev/kvm not found. Enable KVM virtualization before starting VMs." >&2
 fi
 if [ ! -d /sys/kernel/mm/ksm ]; then
   echo "WARNING: /sys/kernel/mm/ksm not found. Host kernel must be built with CONFIG_KSM=y." >&2

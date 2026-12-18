@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build the minimal hardware-agnostic helper shared library (libpage_queue.so).
+# Build the helper shared library (libpage_queue.so).
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

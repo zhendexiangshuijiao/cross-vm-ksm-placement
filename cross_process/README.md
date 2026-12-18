@@ -1,6 +1,6 @@
 # Cross-Process Request-Boundary Page Placement
 
-Hardware-agnostic toolkit for cross-process timed page-queue release placement on Linux.
+Cross-process timed page-queue release placement workflow on Linux.
 
 ## Structure
 

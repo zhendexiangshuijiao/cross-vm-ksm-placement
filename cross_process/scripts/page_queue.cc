@@ -1,9 +1,5 @@
-// Minimal, hardware-agnostic Linux helper library for cross-process page-queue
-// release, page-cache eviction, /proc/self/pagemap probing, and offline
-// first-access fault-timing calibration.
-//
-// Depends strictly on standard POSIX / Linux interfaces; contains no hardware
-// or memory-controller geometry assumptions.
+// Helper library for cross-process page-queue release, page-cache eviction,
+// /proc/self/pagemap probing, and offline first-access fault-timing calibration.
 
 #include <errno.h>
 #include <fcntl.h>

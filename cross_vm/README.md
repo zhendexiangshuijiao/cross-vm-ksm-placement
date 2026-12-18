@@ -1,6 +1,6 @@
 # Cross-VM KSM Page Placement
 
-Hardware-agnostic toolkit for cross-VM directional page placement under Linux KVM/QEMU and KSM.
+Cross-VM directional page placement workflow using Linux KVM/QEMU and KSM.
 
 ## Structure
 

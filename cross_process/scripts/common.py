@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
-Shared pure-Python utilities for the hardware-agnostic Cross-Process
-request-boundary page-queue placement workflow.
+Shared utilities for the cross-process request-boundary page-queue placement workflow.
 """
 import ctypes
 import json
