@@ -3,14 +3,20 @@
 *.swp
 *.swo
 
-# Local config & generated runtime workspace
+# Local config & generated runtime workspaces
 config.env
 workdir/
+trials/
+results/
 
 # Python caches
 __pycache__/
 *.py[cod]
 .venv/
+
+# Compiled shared libraries & objects
+*.so
+*.o
 
 # VM images, model checkpoints, keys, and run outputs
 *.img
@@ -26,4 +32,3 @@ vm_key
 vm_key.pub
 *.pem
 seed_*/
-results/
