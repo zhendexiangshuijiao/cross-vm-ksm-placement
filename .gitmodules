@@ -1,0 +1,7 @@
+[submodule "third_party/DRAMDig"]
+	path = third_party/DRAMDig
+	url = https://github.com/dramdig/DRAMDig.git
+[submodule "third_party/blacksmith"]
+	path = third_party/blacksmith
+	url = https://github.com/comsec-group/blacksmith.git
+	branch = public

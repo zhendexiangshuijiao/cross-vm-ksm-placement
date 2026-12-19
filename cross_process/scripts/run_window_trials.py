@@ -170,9 +170,9 @@ def main() -> int:
     release_delay_ms = (
         args.release_delay_ms
         if args.release_delay_ms is not None
-        else float(cfg_get(cfg, "RELEASE_DELAY_MS", "2300"))
+        else float(cfg_get(cfg, "RELEASE_DELAY_MS", "1000"))
     )
-    queue_span = args.queue_span_pages or int(cfg_get(cfg, "QUEUE_SPAN_PAGES", "3048"))
+    queue_span = args.queue_span_pages or int(cfg_get(cfg, "QUEUE_SPAN_PAGES", "2048"))
     window_pages = args.window_pages or int(cfg_get(cfg, "WINDOW_PAGES", "20"))
     cfg_skip = cfg_get(cfg, "WINDOW_SKIP_PAGES", "")
     if args.window_skip_pages >= 0:

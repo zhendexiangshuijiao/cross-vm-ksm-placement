@@ -75,7 +75,7 @@ class CrossVMRunner:
         self.model_port = int(cfg_get(file_cfg, "MODEL_SSH_PORT", "22231"))
         self.peer_port = int(cfg_get(file_cfg, "PEER_SSH_PORT", "22232"))
         self.guest_user = cfg_get(file_cfg, "GUEST_USER", "ubuntu")
-        self.guest_swap_gb = int(cfg_get(file_cfg, "GUEST_SWAP_GB", "2"))
+        self.guest_swap_gb = int(cfg_get(file_cfg, "GUEST_SWAP_GB", "0"))
 
         self.py_mount_mode = cfg_get(file_cfg, "PY_MOUNT_MODE", "site_packages")
         self.py_host_path = cfg_get(file_cfg, "PY_HOST_PATH", "")
